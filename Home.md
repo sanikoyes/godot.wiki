@@ -54,7 +54,7 @@
 *  [Shader 材质](tutorial_shader_materials) 
 *  [光照](tutorial_lighting) 
 *  [阴影](tutorial_shadow_mapping)
-*  [High Dynamic Range](tutorial_hdr)
+*  [动态全局光/High Dynamic Range](tutorial_hdr)
 *  ~~[光线烘培](tutorial_light_baking)~~ 
 *  ~~[3D 精灵](tutorial_3d_sprites)~~ 
 *  ~~[使用 AnimationTreePlayer](tutorial_animation_tree)~~
