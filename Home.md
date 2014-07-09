@@ -93,39 +93,38 @@
 
 #### 语言及脚本
 
-*  [GDScript](gdscript) 内置的简单/Built-in, simple, flexible and efficient scripting language.
-*  [Shader](shader) Built-in, portable, shader language.
-*  [Locales](locales) List of supported locale strings.
+*  [GDScript](gdscript) 内置的简单高效又不失灵活的脚本语言.
+*  [Shader](shader) 内置的跨平台 shader 语言.
+*  [Locales](locales) 支持的语言本地化/locale列表.
 
 # 资源管理
 #### 通用
 
-*  [Image Files](image_files) Managing image files (read first!).
+*  [图片](image_files) 管理图片文件 (请先读!).
 
 #### 导入资源
 
-*  [Import Process](import_process) The import process described.
-*  [Importing Textures](import_textures) Importing textures.
-*  [Importing 3D Meshes](import_meshes) Importing 3D meshes.
-*  [Importing 3D Scenes](import_3d) Importing 3D scenes.
-*  [Importing Fonts](import_fonts) Importing fonts.
-*  [Importing Audio Samples](import_samples) Importing audio samples.
-*  [Importing Translations](import_translation) Importing translations.
+*  [导入处理](import_process) 导入功能说明.
+*  [导入贴图](import_textures)
+*  [导入 3D Meshes](import_meshes)
+*  [导入 3D 场景](import_3d)
+*  [导入字体](import_fonts)
+*  [导入音效](import_samples)
+*  [导入翻译文件](import_translation)
 
 #### 导出工程
 
-*  [Export](export) Exporting Projects.
-*  [One Click Deploy](one_click_deploy) One Click Deploy.
-*  [Exporting Images](export_images) Tools for converting image files and creating atlases on export.
-*  [PC](export_pc) Exporting for PC (Mac, Windows, Linux).
-*  [Android](export_android) Exporting for Android.
-*  ~~[BlackBerry 10](export_bb10) Exporting for BlackBerry 10.~~
-*  [iOS](export_ios) Exporting for iOS.
-*  ~~[NaCL](export_nacl) Exporting for Google Native Client.~~
-*  ~~[HTML5](export_html5) Exporting for HTML5 (using asm.js).~~
-*  ~~[Consoles](export_consoles) Exporting for consoles (PS3, PSVita, etc).~~
+*  [导出](export) 导出工程.
+*  [一键发布](one_click_deploy)
+*  [导出图片](export_images) 转换图片及创建贴图集.
+*  [PC](export_pc) 导出 PC 平台 (Mac, Windows, Linux).
+*  [Android](export_android) 导出 Android 平台.
+*  ~~[BlackBerry 10](export_bb10) 导出 BlackBerry 10 平台.~~
+*  [iOS](export_ios) 导出 IOS 平台.
+*  ~~[NaCL](export_nacl) 导出 Google Native Client.~~
+*  ~~[HTML5](export_html5) 导出 HTML5 (using asm.js).~~
+*  ~~[Consoles](export_consoles) 导出主机平台 (PS3, PSVita, etc).~~
 
 # 高级内容
 
-[Advanced](advanced) Advanced Topics (C++ Programming, File Formats, Porting, etc).
-
+[高级](advanced) 高级主题 (C++ 开发, 文件格式, 移植, 等).
