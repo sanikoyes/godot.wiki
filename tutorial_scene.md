@@ -1,9 +1,10 @@
-# Scenes and Nodes
+# 场景和节点
 
-### Introduction
+### 介绍
 
 <p align="center"><img src="images/chef.png"></p>
 
+想象一下你不是一位游戏开发者而是一位厨师，
 Imagine for a second that you are not a game developer anymore. Instead, You are a chef! Change your hipster outfit for a toque and a double breasted jacket. Now, instead of making games, you create new and delicious recipes for your guests. 
 
 So, how does a chef create a recipe? Recipes are divided in two sections, the first is the ingredients and the second is the instructions to prepare it. This way, anyone can follow the recipe and savor your magnificent creation.
