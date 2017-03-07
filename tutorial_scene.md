@@ -74,7 +74,7 @@ A scene is composed of a group of nodes organized hierarchically (in tree fashio
 
 Basically, the Godot editor is a *scene editor*. It has plenty of tools for editing 2D and 3D scenes as well as user interfaces, but all the editor revolves around the concept of editing a scene and the nodes that compose it.
 
-从本质上讲，godot引擎是一个“场景编辑器”，其中拥有大量的工具来编辑2d和3d的场景以及用户界面，但是所有的编辑器都是围绕定制一个场景以及填充他的结点展开的。
+从本质上讲，godot引擎是一个“场景编辑器”，其中拥有大量的工具来编辑2d和3d的场景以及用户界面，但是所有的编辑器都是围绕场景以及填充场景的结点展开的。
 
 ### Creating New Project
 
