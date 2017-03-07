@@ -21,7 +21,8 @@ There are many types of nodes, some show images, others play sound, other nodes 
 结点是多种多样的，有些结点展示图片，另一些播放声音，还有一些显示3d模型，等等。
 
 ### Nodes
-结点
+###结点
+
 But let's go to the basics. A node is a basic element for creating a game, it has the following characteristics:
 
 *  Has a name.
@@ -50,7 +51,8 @@ This is probably not clear yet and it makes little sense, but everything will cl
 
 现在你也许还并不清楚，不太明白，然而在之后几章的学习中就会逐渐明朗起来。现阶段最重要的是要记住结点的存在以及组织结点的方式。
 ### Scenes
-场景
+###场景
+
 <p align="center"><img src="images/scene.png"></p>
 
 Now that the existence of nodes has been defined, the next logical step is to explain what a Scene is.
