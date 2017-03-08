@@ -35,7 +35,7 @@ But let's go to the basics. A node is a basic element for creating a game, it ha
 * 拥有一个名称（Names）。
 * 拥有可供修改的属性。
 * 逐帧运行以接收callback调用。
-* 可继承性（以拥有更多功能函数）。
+* 可扩展性（以拥有更多功能函数）。
 * 能够添加其它结点为子结点。
 
 <p align="center"><img src="images/tree.png"></p>
